@@ -15,7 +15,13 @@
     />
   </head>
   <body>
-    <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+    <div
+      id="status"
+      class="status"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></div>
 
     <div id="charts">
       <div id="cpu-chart" class="chart">
@@ -48,6 +54,9 @@
     </div>
 
     <script src="https://d3js.org/d3.v7.min.js"></script>
-    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script
+      type="module"
+      src="{{ url_for('static', filename='js/main.js') }}"
+    ></script>
   </body>
 </html>
